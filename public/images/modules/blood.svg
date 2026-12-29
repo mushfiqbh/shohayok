@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Blood donation drops">
+  <rect width="400" height="300" fill="#FFF1F2"/>
+  <path d="M120 60 C120 60 80 110 80 140 a40 40 0 0 0 80 0 C160 110 120 60 120 60Z" fill="#BE123C"/>
+  <path d="M220 90 C220 90 185 135 185 160 a35 35 0 0 0 70 0 C255 135 220 90 220 90Z" fill="#E11D48"/>
+  <path d="M300 50 C300 50 270 90 270 112 a30 30 0 0 0 60 0 C330 90 300 50 300 50Z" fill="#FB7185"/>
+  <rect x="60" y="220" width="280" height="20" rx="10" fill="#FECDD3"/>
+  <text x="200" y="268" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#9F1239">Donate. Save a life.</text>
+</svg>

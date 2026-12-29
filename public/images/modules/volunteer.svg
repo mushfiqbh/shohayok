@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Volunteers">
+  <rect width="400" height="300" fill="#F0FDF4"/>
+  <g>
+    <circle cx="120" cy="110" r="30" fill="#15803D"/><rect x="92" y="146" width="56" height="90" rx="22" fill="#15803D"/>
+    <circle cx="200" cy="96" r="32" fill="#0F766E"/><rect x="170" y="134" width="60" height="100" rx="24" fill="#0F766E"/>
+    <circle cx="282" cy="110" r="30" fill="#65A30D"/><rect x="254" y="146" width="56" height="90" rx="22" fill="#65A30D"/>
+  </g>
+  <path d="M200 250 C200 250 178 236 178 224 a11 11 0 0 1 22 -6 a11 11 0 0 1 22 6 C222 236 200 250 200 250Z" fill="#DC2626"/>
+</svg>

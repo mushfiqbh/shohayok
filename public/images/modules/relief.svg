@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Relief supplies">
+  <rect width="400" height="300" fill="#FFFBEB"/>
+  <rect x="60" y="150" width="110" height="90" fill="#D97706"/>
+  <rect x="60" y="150" width="110" height="20" fill="#B45309"/>
+  <rect x="200" y="170" width="90" height="70" fill="#F59E0B"/>
+  <rect x="150" y="200" width="46" height="40" rx="6" fill="#0369A1"/>
+  <rect x="300" y="120" width="40" height="120" rx="14" fill="#38BDF8"/>
+  <rect x="306" y="100" width="28" height="22" fill="#0369A1"/>
+  <text x="200" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#92400E">Food · Water · Medicine</text>
+</svg>

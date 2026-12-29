@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Fire in a settlement">
+  <rect width="800" height="500" fill="#1C1917"/>
+  <rect x="100" y="260" width="140" height="130" fill="#78350F"/>
+  <path d="M90 260 L170 190 L250 260Z" fill="#451A03"/>
+  <rect x="330" y="280" width="120" height="110" fill="#92400E"/>
+  <path d="M320 280 L390 220 L460 280Z" fill="#451A03"/>
+  <rect x="540" y="240" width="130" height="150" fill="#7C2D12"/>
+  <path d="M530 240 L605 170 L680 240Z" fill="#431407"/>
+  <g fill="#F97316">
+    <path d="M140 250 q-30 -50 0 -90 q20 40 30 -10 q30 50 -30 100z"/>
+    <path d="M380 250 q-26 -46 0 -80 q18 36 28 -8 q26 44 -28 88z" fill="#FACC15"/>
+    <path d="M600 230 q-30 -50 0 -90 q20 40 30 -10 q30 50 -30 100z"/>
+  </g>
+  <text x="40" y="470" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#FED7AA">Fire</text>
+</svg>

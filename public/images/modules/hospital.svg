@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Hospital building">
+  <rect width="400" height="300" fill="#ECFEFF"/>
+  <rect x="90" y="90" width="220" height="180" fill="#fff" stroke="#0F766E" stroke-width="4"/>
+  <rect x="170" y="200" width="60" height="70" fill="#0F766E"/>
+  <rect x="180" y="60" width="40" height="30" fill="#0F766E"/>
+  <rect x="190" y="120" width="20" height="8" fill="#DC2626"/>
+  <rect x="195" y="115" width="8" height="18" fill="#DC2626"/>
+  <g fill="#99F6E4">
+    <rect x="115" y="120" width="30" height="26"/><rect x="255" y="120" width="30" height="26"/>
+    <rect x="115" y="170" width="30" height="26"/><rect x="255" y="170" width="30" height="26"/>
+  </g>
+</svg>

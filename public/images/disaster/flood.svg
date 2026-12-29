@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Flooded village">
+  <rect width="800" height="500" fill="#BAE6FD"/>
+  <rect y="300" width="800" height="200" fill="#0284C7"/>
+  <path d="M0 330 q40 -18 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0" fill="none" stroke="#E0F2FE" stroke-width="6"/>
+  <path d="M0 380 q40 -18 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0" fill="none" stroke="#E0F2FE" stroke-width="6"/>
+  <rect x="90" y="200" width="120" height="110" fill="#F59E0B"/>
+  <path d="M80 200 L150 140 L220 200Z" fill="#B45309"/>
+  <rect x="330" y="230" width="110" height="90" fill="#FDE68A"/>
+  <path d="M320 230 L385 180 L450 230Z" fill="#92400E"/>
+  <rect x="560" y="210" width="100" height="100" fill="#FCA5A5"/>
+  <path d="M550 210 L610 160 L670 210Z" fill="#7F1D1D"/>
+  <circle cx="700" cy="110" r="36" fill="#FDE047"/>
+  <text x="40" y="470" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#fff">Flood</text>
+</svg>
